@@ -12,7 +12,7 @@ This is a guide for building this project in your local enviromment.
 
 ## 2.Install dev enviromment
 - Download `hackacode-front-omega`. For this:
-  - Go to a folder location where you would like to have the project by using the terminal (You can use 'cd <path>` to move though folders on the terminal. Where `.` means the actual folder and `..` the parent folder.
+  - Go to a folder location where you would like to have the project by using the terminal (You can use `cd <path>` to move though folders on the terminal. Where `.` means the actual folder and `..` the parent folder.
   - Run the following command: 'git clone git@github.com:jonathanMM97/hackacode-front-omega.git` to clone the project.
   - You should now be able to open the project with your favourite IDE!
 - In the terminal, in the root directory for `hackacode-front-omega`, run `npm install` or `npm i` and wait for it to finish, it may take some time.
