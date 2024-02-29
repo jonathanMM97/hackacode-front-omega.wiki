@@ -6,9 +6,10 @@ This `Wiki` is intended to help Developers and Reviewers know what tools and rul
 If this is your first time in here you'll probably need some help setting up the project. If that is your case check [build setup].
 
 # Most frequent NPM Scripts
+```
+# install dependencies
+npm i
 
-`# install dependencies`
-`npm i`
-
-`# serve at localhost:5173`
-`npm run dev`
+# serve at localhost:5173
+npm run dev
+```
